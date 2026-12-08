@@ -16,6 +16,12 @@ Then open `http://localhost:4173`. There is no build step and no package install
 
 The initialization sequence is shown once per browser tab (`sessionStorage`). Use **SKIP INTRO** to bypass it. The top-right effects control disables the decorative animation; `prefers-reduced-motion` is honored by the stylesheet. Catalogue edits and support tickets persist only in that browser. To reset the preview, clear site storage in browser devtools.
 
+## Editing panel defaults
+
+Edit [`panel-config.js`](./panel-config.js) to change the five default panel IDs, names, descriptions, INR purchase prices, availability, and companion-tool checklist copy. The `price` field is the one-time purchase price; do not add a separate renewal price—the app derives the monthly renewal as exactly 50% of `price`.
+
+The local operator preview can also change catalogue values in the browser. Those saved values in `localStorage` take precedence over `panel-config.js` for that browser. To view changed code defaults after saving local edits, clear this site's browser storage or use a fresh browser profile. The config file defines defaults only; it is not a secure production admin system.
+
 ## Preview features
 
 - Five seeded Free Fire companion products: `HEADSHOT_LAB`, `SURVIVAL_PROTOCOL`, `BOT_MATCH_PLANNER`, `FAIR_PLAY_GUARD`, and `LOADOUT_INTEL`, with demonstration prices of ₹1,000–₹5,000.
