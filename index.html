@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070909" />
+  <meta name="description" content="BLACKNET — a considered marketplace for digital tools." />
+  <title>BLACKNET // Access the network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div id="boot" class="boot-screen" aria-label="System initialization">
+    <div class="boot-inner"><div class="boot-mark">B<span>_</span></div><p class="eyebrow">BLACKNET / CORE INITIALIZATION</p><div id="boot-lines" class="boot-lines"></div><div class="boot-progress"><i id="boot-progress"></i></div><button id="skip-boot" class="text-button">SKIP INTRO <span>↗</span></button></div>
+  </div>
+  <div id="app" class="app-shell is-hidden">
+    <div class="topline"><span><i class="pulse"></i> NETWORK STATUS <b>OPERATIONAL</b></span><span class="topline-right">ENCRYPTED SESSION <span class="dim">//</span> <span id="clock">--:--:-- UTC</span><button id="effects-toggle" class="mini-toggle" aria-label="Toggle visual effects" title="Toggle visual effects">◉</button></span></div>
+    <header class="site-header"><a class="brand" href="#home" aria-label="BLACKNET home"><span class="brand-icon">B<span>_</span></span><span>BLACKNET<small>PRIVATE DIGITAL NETWORK</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="#home" data-route="home">HOME</a><a href="#panels" data-route="panels">PANELS <span class="nav-count">05</span></a><a href="#tools" data-route="tools">TOOLS</a><a href="#membership" data-route="membership">MEMBERSHIP</a><a href="#support" data-route="support">SUPPORT</a></nav><div class="header-actions"><button id="login-button" class="login-button">LOGIN <span>↗</span></button><button id="menu-toggle" class="menu-toggle" aria-label="Open navigation">☰</button></div></header>
+    <main id="main-content"></main>
+    <footer class="site-footer"><a class="footer-brand" href="#home">BLACKNET<span>_</span></a><span>PRIVATE BY DESIGN. TRANSPARENT BY DEFAULT.</span><a href="#admin">OPERATOR PREVIEW ↗</a><span>© 2025 BLACKNET SYSTEMS</span></footer>
+    <div class="bottom-status"><span><i class="pulse"></i> ALL SYSTEMS NOMINAL</span><span>LATENCY <b>24MS</b></span><span class="bottom-uptime">UPTIME <b>99.98%</b></span><span class="bottom-build">BUILD 2.5.0 // IN</span></div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
