@@ -2,7 +2,7 @@
 
 A responsive, terminal-inspired marketplace **front-end preview** for the BLACKNET concept. The repository started as an empty shell; this implementation is a dependency-free browser app that can be served locally or deployed as a static site.
 
-> **Important — not a production commerce system.** This build does not have a backend, database, secure authentication, admin authorization, Razorpay integration, payment webhooks, recurring billing, email delivery, private product delivery, or real support transmission. It does not take payments or create subscriptions. The local account, support form, and operator catalogue controls are for interface preview only and use browser `localStorage`. Do not put real customer information in them or use this build to sell products.
+> **Important — not a production commerce system.** This build does not have a backend, database, secure authentication, admin authorization, Razorpay integration, payment webhooks, recurring billing, email delivery, private product delivery, or real support transmission. It does not take payments or create subscriptions. The support form and operator catalogue controls are for interface preview only and use browser `localStorage`. Do not put real customer information in them or use this build to sell products.
 
 ## Run locally
 
@@ -28,9 +28,9 @@ The local operator preview can also change catalogue values in the browser. Thos
 - Free in-browser practice checklists and private session notes for each companion tool. Progress is saved locally and does not connect to Free Fire.
 - The products are fair-play guides only: no aim assistance, invulnerability, automated matchmaking, game modification, or report/enforcement evasion.
 - Monthly renewal prices are derived from the purchase price at exactly 50%, both in the UI and local catalogue editor. The renewal input is read-only.
-- Responsive home, catalogue, product detail, membership terms, account terminal, support channel, and local operator preview.
+- Responsive home, catalogue, product detail, membership terms, support channel, and local operator preview. There is no account or sign-in flow; the site is browsable without one.
 - Checkout deliberately stops at an explanatory setup-required message. There is no fake payment success state.
-- Support requests and preview identity are local-only. The account terminal never claims to have actual purchases or subscriptions.
+- Support requests are local-only and stored in the browser.
 - Keyboard-accessible navigation, input constraints, a reduced-effects toggle, and decorative matrix canvas.
 
 ## Before a real launch
