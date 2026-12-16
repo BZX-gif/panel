@@ -6,21 +6,21 @@ export const DEFAULT_PANELS = [
     id: 'BN-001',
     name: 'HEADSHOT_LAB',
     description: 'A fair-play aim practice planner for deliberate, in-game training-ground drills. No aim assistance or game modification.',
-    price: 1000,
+    price: 39,
     active: true,
   },
   {
     id: 'BN-002',
-    name: 'SURVIVAL_PROTOCOL',
+    name: 'GHOST_PROTOCOL',
     description: 'A tactical preparation checklist for positioning, awareness, and decision-making. No invulnerability or gameplay advantage.',
-    price: 2000,
+    price: 1299,
     active: true,
   },
   {
     id: 'BN-003',
-    name: 'BOT_MATCH_PLANNER',
+    name: 'GOD_MOD',
     description: 'A manual practice-session planner and match journal. It never queues, controls, or automates Free Fire.',
-    price: 3000,
+    price: 4999,
     active: true,
   },
   {
@@ -28,14 +28,14 @@ export const DEFAULT_PANELS = [
     name: 'FAIR_PLAY_GUARD',
     description: 'An account-safety and fair-play guide with official-channel reporting and appeal preparation. No report evasion.',
     price: 4000,
-    active: true,
+    active: false,
   },
   {
     id: 'BN-005',
     name: 'LOADOUT_INTEL',
     description: 'A personal loadout, map-preparation, and improvement journal for planning your next legitimate match.',
     price: 5000,
-    active: true,
+    active: false,
   },
 ];
 
