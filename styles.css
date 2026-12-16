@@ -70,3 +70,9 @@
 .runtime-panel:after{background:#0c111a}.membership-card:after{background:#0b0f0e}.product-form:after{background:#0c120e}.ticket:after{background:#0b0f0e}
 .source-hero:after{content:"while (true) { render(); }  ·  if (state) update();  ·  return <UI />;";background:repeating-linear-gradient(90deg,transparent 0 15px,#8ca2c018 15px 16px);color:#91a0b8;animation:code-line-cycle 12s steps(1,end) infinite}
 @media(prefers-reduced-motion:reduce){:where(.site-header,.site-footer,.source-hero,.runtime-panel,.code-card,.terminal-card,.tool-side,.membership-card,.dash-side,.dash-stat,.product-form,.ticket,.empty-state,.detail-visual,.data-table,.policy-note)::after,.code-card:after,.runtime-panel:after,.terminal-card:after,.tool-side:after,.membership-card:after,.product-form:after,.ticket:after,.source-hero:after{animation:none!important}}
+
+/* Make the purchase path visible directly on every available panel card. */
+.code-card .product-actions{display:grid;justify-items:end;gap:5px;flex:none}
+.code-card .product-buy{display:inline-flex;align-items:center;gap:9px;padding:8px 10px;border:1px solid var(--token-lime);background:var(--token-lime);color:#0b1009;font:500 9px var(--mono);letter-spacing:.06em;white-space:nowrap;transition:.2s}
+.code-card .product-buy:hover{background:#d2ff9e;border-color:#d2ff9e;box-shadow:0 0 18px #b7ef7933}
+.code-card .product-buy span{font-size:13px}
